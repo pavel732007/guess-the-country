@@ -5,4 +5,16 @@
 }
 
 body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #14304a;
+  background: #e3edf5;
+}
+
+/* #app растягивается, чтобы всё было по центру */
+#app {
+  display: flex;
+  flex: 1;
 }
